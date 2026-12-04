@@ -1,9 +1,9 @@
 # Course-Business-and-Wesite-Hypothetical---Group-Project
 A multi-page website for a fictional course-offering business,built to a brief set by my instituiton 
 
-Empowering the Nation_APPLICATION Visual studio Code- All code for he APP
+Buiness: Empowering the Nation
 
-GROUP MEMBERS included:
+Group members included:
 Tristan Hoskins(me)
 Cassidy Bekker
 Lerato Phiri.
